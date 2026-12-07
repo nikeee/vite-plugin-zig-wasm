@@ -10,6 +10,6 @@
   },
   "devDependencies": {
     "@ziglang/cli": "^0.0.14",
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   }
 }
